@@ -1,5 +1,10 @@
 # Bibliography: journal abbreviations
 
+pandoc/quarto: test/use in yaml header:
+
+citation-abbreviations: ncbi-abbreviations.json
+
+
 ## abbreviations-ltwa.json
 
 -   Status: not complete (check reference section and add missing to json)

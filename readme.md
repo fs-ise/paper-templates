@@ -143,6 +143,27 @@ docker build -t pandoc_dockerfile .
     - There is no need to follow a specific template when submitting your manuscript in Word. However, please ensure your heading levels are clear, and the sections clearly defined.
 -   Status: Developmental
 
+## Research Synthesis Methods (RSM)
+
+- [Manuscript template](APA-7.docx) (generic layout)
+- [CSL for references](https://github.com/citation-style-language/styles/blob/master/american-medical-association.csl)
+- Author guidelines:
+  - [Preparing your materials](https://www.cambridge.org/core/journals/research-synthesis-methods/information/author-instructions/preparing-your-materials)
+  - [Submitting your materials](https://www.cambridge.org/core/journals/research-synthesis-methods/information/author-instructions/submitting-your-materials)
+  - [Research transparency](https://www.cambridge.org/core/journals/research-synthesis-methods/information/journal-policies/research-transparency)
+- Notes:
+  - Free-format initial submission.
+  - No formal page limit for research articles.
+  - Abstract: maximum 250 words.
+  - Keywords: 4–6.
+  - Mandatory Highlights section following the abstract.
+  - AMA reference style (numbered superscript citations).
+  - Mandatory CRediT author contributions.
+  - Mandatory data availability statement.
+  - Archive research code using GitHub/Zenodo where applicable.
+  - Submit figures and tables separately at revision.
+- Status: Developmental
+
 # Additional resources
 
 Searching CSL by example: https://csl.mendeley.com/searchByExample/
